@@ -38,7 +38,7 @@ Les led sont situées à une distance de 15 cm du tapis roulant offrant le meill
 
 Le Dôme de dimension 900mm*700mm se place ainsi au dessus de l'ensemble éclairage. Le Dôme présente un trou en son sommet au centre de taille 40m*40mm.
 
-# Conclusion
+## Conclusion
 
 Vous venez de terminer l'installation du système. Pour toutes questions se référer à la documentation technique.
 
