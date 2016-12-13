@@ -3,8 +3,8 @@
 ## Présentation générale
 
 L'ensemble du système permettant le contrôle des marrons peut être défini en plusieurs parties:
- 1. L'optique
- 2. La caméra
+ 1. La caméra
+ 2. L'optique
  3. L'éclairage
 
 Photos du montage et schémas explicatifs !!
@@ -14,15 +14,24 @@ Lorsque les marrons se retrouvent en face de la caméra, elle réalise un calcul
 Ensuite un robot vient choisir les marrons de classe 1 pour les déposer dans un bac destiné à faire des marrons glacés. Les autres marrons (de classe 2) restent sur le tapis et sont acheminés vers un autre bac pour en faire de la crème. 
 Le tapis roulant à pour caractéristiques d'être en bande PVC lisse et de couleur verte.
 
-## Optique
-
-L'objectif utilisé (télécentrique ?)
-
 ## Caméra
 
 La caméra est une partie essentielle dans l'acquisition des données et des mesures. Elle va permettre de réaliser au mieux l'acquisition des marrons (résolution) pour permettre de faciliter le traitement par NiVision.
 La caméra matricielle à niveaux de gris est de taille 1/3" (640pixels*480pixels), avec une monture de type C.
 Suivant les calculs il est nécessaire de la placer à une distance de travail égale à ??cm, pour se trouver dans les meilleures conditions possibles.
+
+## Optique
+
+### Choix de l'optique
+
+L'objectif utilisé (télécentrique ?)
+
+### Installation de l'optique
+
+Pour mettre en place l'optique avec la caméra il est nécessaire de s'assurer que la monture correspond bien à la caméra (monture C). 
+Positionner la caméra à la distance de travail définie. (??mm)
+Visser ainsi l'objectif choisi (focale mm) sur la caméra. 
+Pour réaliser la mise au point de la caméra disposez tout d'abord une feuille avec des caractères. Ensuite vous devez ouvrir l'objectif au maximum et le fermer petit à petit jusqu'à ce que les caractères deviennent parfaitement visibles. Si vous arrivez au maximum de fermeture recommencez l'opération.
 
 ## Éclairage
 
