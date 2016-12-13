@@ -1,4 +1,0 @@
-* f
-* ff
-* fffff
-* fff
