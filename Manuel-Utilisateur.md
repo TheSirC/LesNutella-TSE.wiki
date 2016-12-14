@@ -5,7 +5,7 @@
 L'ensemble du système permettant le contrôle des marrons peut être défini en plusieurs parties:
  1. [La caméra](https://github.com/TheSirC/LesNutella-TSE/wiki/Manuel-Utilisateur#cam%C3%A9ra)
  2. [L'optique](https://github.com/TheSirC/LesNutella-TSE/wiki/Manuel-Utilisateur#optique)
- 3. [L'éclairage](https://github.com/TheSirC/LesNutella-TSE/wiki/Manuel-Utilisateur/_edit#%C3%89clairage)
+ 3. [L'éclairage](https://github.com/TheSirC/LesNutella-TSE/wiki/Manuel-Utilisateur/#%C3%89clairage)
 
 Photos du montage et schémas explicatifs !!
 
