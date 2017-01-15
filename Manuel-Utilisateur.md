@@ -7,15 +7,15 @@ L'ensemble du système permettant le contrôle des marrons peut être défini en
  2. [L'optique](https://github.com/TheSirC/LesNutella-TSE/wiki/Manuel-Utilisateur#optique)
  3. [L'éclairage](https://github.com/TheSirC/LesNutella-TSE/wiki/Manuel-Utilisateur/#%C3%89clairage)
 
-##Schéma du montage
+## Schéma du montage
 
 ![Schéma explicatif du montage](https://github.com/TheSirC/LesNutella-TSE/blob/master/Images/Montage.png)
 
-L'arrivée des marrons sous le système de vision se fait par l'intermédiaire d'un tapis roulant, sans qu'aucun des marrons ne se touchent. Cette situation facilite le traitement d'image et permet d'analyser plusieurs marrons à la fois. 
+L'arrivée des marrons sous le système de vision se fait par l'intermédiaire d'un tapis roulant, sans qu'aucun des marrons ne se touchent. Cette situation facilite le traitement d'image et permet d'analyser plusieurs marrons à la fois.
 
 Lorsque les marrons se retrouvent en face de la caméra, elle réalise un calcul de calibrage par seuillage pour déterminer la classe des marrons suivant leur taille.
 
-Ensuite un robot vient choisir les marrons de classe 1 pour les déposer dans un bac destiné à faire des marrons glacés. Les autres marrons (de classe 2) restent sur le tapis et sont acheminés vers un autre bac pour en faire de la crème. 
+Ensuite un robot vient choisir les marrons de classe 1 pour les déposer dans un bac destiné à faire des marrons glacés. Les autres marrons (de classe 2) restent sur le tapis et sont acheminés vers un autre bac pour en faire de la crème.
 Le tapis roulant a pour caractéristiques d'être en bande PVC lisse et de couleur verte.
 
 ## Caméra
@@ -32,13 +32,13 @@ L'objectif utilisé est un objectif grand-angle de 6mm.
 
 ### Installation de l'optique
 
-Pour mettre en place l'optique avec la caméra il est nécessaire de s'assurer que la monture correspond bien à la caméra (monture C). 
+Pour mettre en place l'optique avec la caméra il est nécessaire de s'assurer que la monture correspond bien à la caméra (monture C).
 Positionner la caméra à la distance de travail définie. (500mm)
-Visser ainsi l'objectif choisi (focale 6mm) sur la caméra. 
+Visser ainsi l'objectif choisi (focale 6mm) sur la caméra.
 Pour réaliser la mise au point de la caméra :  
  1. Disposer tout d'abord une feuille avec des caractères.
- 
- 2. Ouvrir l'objectif au maximum 
+
+ 2. Ouvrir l'objectif au maximum
 
  3. Fermer petit à petit jusqu'à ce que les caractères deviennent parfaitement visibles. Si le maximum de fermeture est atteint, recommencer l'opération.
 
@@ -53,12 +53,10 @@ L'ensemble ainsi constitué (tapis + DEL) est recouvert d'un dôme en polystyrè
 
 Les DEL sont situées à une distance de 150mm du tapis roulant, offrant le meilleur contraste des marrons.
 
-### Dôme 
+### Dôme
 
 Le Dôme de dimension 900mm*700mm se place au dessus de l'ensemble de l'éclairage. Le dôme présente un trou en son sommet au centre de diamètre ??mm, pour laisser passer l'objectif.
 
 ## Conclusion
 
 Vous venez de terminer l'installation du système. Pour toutes questions supplémentaires, se référer à la documentation technique.
-
-
