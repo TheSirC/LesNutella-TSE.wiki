@@ -7,7 +7,9 @@ L'ensemble du système permettant le contrôle des marrons peut être défini en
  2. [L'optique](https://github.com/TheSirC/LesNutella-TSE/wiki/Manuel-Utilisateur#optique)
  3. [L'éclairage](https://github.com/TheSirC/LesNutella-TSE/wiki/Manuel-Utilisateur/#%C3%89clairage)
 
-Photos du montage et schémas explicatifs !!
+##Schéma du montage
+
+![Schéma explicatif du montage](https://github.com/TheSirC/LesNutella-TSE/blob/master/Images/Montage.png)
 
 L'arrivée des marrons sous le système de vision se fait par l'intermédiaire d'un tapis roulant, sans qu'aucun des marrons ne se touchent. Cette situation facilite le traitement d'image et permet d'analyser plusieurs marrons à la fois. 
 Lorsque les marrons se retrouvent en face de la caméra, elle réalise un calcul de calibrage par seuillage pour déterminer la classe des marrons suivant leur taille.
