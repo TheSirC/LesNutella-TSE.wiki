@@ -20,7 +20,7 @@ Ensuite un robot vient choisir les marrons de classe 1 pour les déposer dans un
 
 ## Caméra
 
-La caméra est une partie essentielle dans l'acquisition des données et des mesures. Elle va permettre de réaliser au mieux l'acquisition des marrons (résolution) pour permettre de faciliter le traitement par NiVision. La caméra matricielle à niveaux de gris est de taille 1/3" (640pixels*480pixels), avec une monture de type C. Suite aux calculs, il est nécessaire de la placer à une distance de travail égale à 500mm pour se trouver dans les meilleures conditions possibles.
+La caméra est une partie essentielle dans l'acquisition des données et des mesures. Elle va permettre de réaliser au mieux l'acquisition des marrons (résolution) pour permettre de faciliter le traitement par NiVision. La caméra matricielle à niveaux de gris est de taille 1/3" (640pixels x 480pixels), avec une monture de type C. Suite aux calculs, il est nécessaire de la placer à une distance de travail égale à 500mm pour se trouver dans les meilleures conditions possibles.
 
 ## Optique
 
@@ -30,7 +30,11 @@ L'objectif utilisé est un objectif grand-angle de 6mm.
 
 ### Installation de l'optique
 
-Pour mettre en place l'optique avec la caméra il est nécessaire de s'assurer que la monture correspond bien à la caméra (monture C). Positionner la caméra à la distance de travail définie. (500mm) Visser ainsi l'objectif choisi (focale 6mm) sur la caméra. Pour réaliser la mise au point de la caméra :
+Pour mettre en place l'optique avec la caméra il est nécessaire de s'assurer que la monture correspond bien à la caméra (monture C).
+
+Positionner la caméra à la distance de travail définie (375mm). Visser ainsi l'objectif choisi (focale 6mm) sur la caméra.
+
+ Pour réaliser la mise au point de la caméra :
 
 1. Disposer tout d'abord une feuille avec des caractères.
 
@@ -42,7 +46,7 @@ Pour mettre en place l'optique avec la caméra il est nécessaire de s'assurer q
 
 ### Type d'éclairage
 
-L'éclairage retenu est un panneau constitué de DEL de couleur verte reparties le long du tapis roulant. L'ensemble ainsi constitué (tapis + DEL) est recouvert d'un dôme en polystyrène blanc.
+L'éclairage retenu est un panneau constitué de DEL de couleur verte repartie le long du tapis roulant. L'ensemble ainsi constitué (tapis + DEL) est recouvert d'un dôme en polystyrène blanc.
 
 ### Positionnement de l'éclairage
 
@@ -50,7 +54,7 @@ Les DEL sont situées à une distance de 150mm du tapis roulant, offrant le meil
 
 ### Dôme
 
-Le Dôme de dimension 900mm*700mm se place au dessus de l'ensemble de l'éclairage. Le dôme présente un trou en son sommet au centre de diamètre ??mm, pour laisser passer l'objectif.
+Le Dôme de dimension 900mm x 700mm se place au dessus de l'ensemble de l'éclairage. Le dôme présente un trou en son sommet au centre de diamètre 6mm, pour laisser passer l'objectif.
 
 ## Conclusion
 
